@@ -36,8 +36,10 @@ jobs:
           name: public-stats
           path: |
             assets/github-stats.svg
+            assets/github-stats-dark.svg
             assets/github-stats.json
             assets/github-trophies.svg
+            assets/github-trophies-dark.svg
           if-no-files-found: error
           retention-days: 1
 
@@ -56,7 +58,9 @@ jobs:
           test -s assets/github-stats.svg
           test -s assets/github-stats.json
           test -s assets/github-trophies.svg
-          git add assets/github-stats.svg assets/github-stats.json assets/github-trophies.svg
+          test -s assets/github-stats-dark.svg
+          test -s assets/github-trophies-dark.svg
+          git add assets/github-stats.json assets/github-{stats,trophies}{,-dark}.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

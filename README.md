@@ -11,7 +11,10 @@ linkedin: [mattrmillerco](https://www.linkedin.com/in/mattrmillerco/)
 classy geeks: [classygeeks.com](https://classygeeks.com)
 
 # 📊 GitHub Stats:
-![Matt Miller GitHub contributions, streaks and languages](./assets/github-stats.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg">
+  <img src="./assets/github-stats.svg" width="800" alt="Matt Miller GitHub contributions, streaks and languages">
+</picture>
 
 # 💻 Proficiency In:
 
@@ -29,7 +32,12 @@ classy geeks: [classygeeks.com](https://classygeeks.com)
 
 ## 🏆 GitHub Trophies & Achievements
 
-[![Profile trophy ranks](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-trophies-dark.svg">
+  <img src="./assets/github-trophies.svg" width="800" alt="Profile trophy ranks">
+</picture>
+</a>
 
 <a href="https://github.com/mattrmiller?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="86" alt="Pair Extraordinaire ×3" title="Pair Extraordinaire ×3" /></a>
 <a href="https://github.com/mattrmiller?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="86" alt="Pull Shark ×3" title="Pull Shark ×3" /></a>

@@ -40,7 +40,7 @@ async function showActivity(card) {
   }
   select.onchange = draw
   draw()
-  const anchor = card.closest('p') || card
+  const anchor = card.closest('p') || card.closest('picture') || card
   anchor.after(panel)
 }
 const card = document.querySelector('img[src$="github-stats.svg"]')
