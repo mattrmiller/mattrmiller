@@ -58,3 +58,40 @@ languages.forEach(([name,p],i) => {
 svg.push('</svg>')
 writeFileSync('assets/github-stats.svg',svg.join('\n')+'\n')
 writeFileSync('assets/github-stats.json',JSON.stringify({updated,metrics,languages,years,days})+'\n')
+
+// Apply github.com/ryo-ma/github-profile-trophy thresholds to collector totals.
+const owned = raw.repositories.filter(repo => repo.sources.includes('owned'))
+const ranks = ['SSS','SS','S','AAA','AA','A','B','C']
+const activity = [1000,500,200,100,50,20,10,1]
+const trophies = []
+function award(title, score, thresholds) {
+  const rank = ranks[thresholds.findIndex(min => count(score) >= min)]
+  if (rank) trophies.push([title, rank])
+}
+award('Commits', raw.totalCommits, [4000,2000,1000,500,200,100,10,1])
+award('Reviews', raw.totalPullRequestReviews, [70,57,45,30,20,8,3,1])
+award('Pull requests', raw.totalPullRequests, activity)
+award('Issues', raw.openIssues + raw.closedIssues, activity)
+award('Stars', s.starsReceived, [2000,700,200,100,50,30,10,1])
+award('Followers', raw.followers, [1000,400,200,100,50,20,10,1])
+award('Repositories', owned.length, [50,45,40,35,30,20,10,1])
+const age = Date.parse(s.refreshedAt) - Date.parse(raw.createdAt)
+award('Experience', Math.floor(age / 8640000000), [70,55,40,28,18,11,6,2])
+if (age >= 3652 * 86400000) trophies.push(['Long-time user','★'])
+if (new Set(owned.flatMap(repo => repo.languages.map(l => l.languageName))).size >= 10)
+  trophies.push(['Multilingual','★'])
+
+const height = 56 + Math.ceil(trophies.length / 5) * 104
+const awards = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 ${height}" width="760" height="${height}" font-family="system-ui,sans-serif">
+<title>${trophies.map(t => t.join(' ')).join(', ')}</title>
+<rect width="760" height="${height}" rx="16" fill="#172131"/>`,
+  label(22,30,'Profile trophy ranks',17,'#f4f7ff'),
+  label(523,29,'Based on collected totals',14)]
+trophies.forEach(([title, rank], i) => {
+  const x = 84 + (i % 5) * 148, y = 74 + Math.floor(i / 5) * 104
+  const color = rank === '★' ? '#ffd580' : rank.startsWith('S') ? '#78e3ce' : '#a6b9ff'
+  awards.push(`<g transform="translate(${x} ${y})" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="${color}" stroke-width="2"/>
+    ${label(0,4,rank,19,color)}${label(0,47,title,14,'#f4f7ff')}</g>`)
+})
+writeFileSync('assets/github-trophies.svg',awards.join('\n')+'\n</svg>\n')

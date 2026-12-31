@@ -34,6 +34,7 @@ jobs:
           path: |
             assets/github-stats.svg
             assets/github-stats.json
+            assets/github-trophies.svg
           if-no-files-found: error
           retention-days: 1
 
@@ -51,9 +52,9 @@ jobs:
       - run: |
           test -s assets/github-stats.svg
           test -s assets/github-stats.json
-          perl -pi -e 's{^\[!\[My Awesome Stats\]\(https://awesome-github-stats\.azurewebsites\.net/.*$}{![Matt Miller GitHub contributions, streaks and languages](./assets/github-stats.svg)}' README.md
-          grep -Fq './assets/github-stats.svg' README.md
-          git add README.md assets/github-stats.svg assets/github-stats.json
+          test -s assets/github-trophies.svg
+          perl -pi -e 's{<!-- trophy-card -->}{[![Profile trophy ranks](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)}' README.md
+          git add README.md assets/github-stats.svg assets/github-stats.json assets/github-trophies.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
