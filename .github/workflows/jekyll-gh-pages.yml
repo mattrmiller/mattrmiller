@@ -6,6 +6,12 @@ on:
   push:
     branches: ["main"]
 
+  # Bot pushes do not trigger push workflows. Build the latest main after refresh.
+  workflow_run:
+    workflows: ["Refresh profile stats"]
+    types: [completed]
+    branches: [main]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -24,10 +30,13 @@ concurrency:
 jobs:
   # Build job
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
