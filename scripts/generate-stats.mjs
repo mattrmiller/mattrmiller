@@ -34,6 +34,8 @@ const escape = str => String(str).replaceAll('&','&amp;').replaceAll('<','&lt;')
 const label = (x,y,value,size=14,color='#b9c6da') =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${color}">${escape(value)}</text>`
 const rect = (x,y,w,h,fill) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${fill}"/>`
+const includesPrivate = raw.repositories.some(repo => repo.isPrivate === true)
+if (!includesPrivate) console.warn('::warning::No private repositories returned. Check ACCESS_TOKEN access.')
 const svg = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="system-ui, sans-serif">
 <title>Matt Miller · GitHub activity</title>
 <rect width="760" height="372" rx="16" fill="#172131"/>`,
@@ -55,7 +57,7 @@ languages.forEach(([name,p],i) => {
   svg.push(label(406,y,name.length>23?name.slice(0,22)+'…':name),label(671,y,p+'%'),
     rect(406,y+7,326,5,'#344257'),rect(406,y+7,3.26*p,5,'#a6b9ff'))
 })
-svg.push('</svg>')
+svg.push(label(406,360,includesPrivate ? 'Includes private repositories' : 'Public repository metrics only',12),'</svg>')
 writeFileSync('assets/github-stats.svg',svg.join('\n')+'\n')
 writeFileSync('assets/github-stats.json',JSON.stringify({updated,metrics,languages,years,days})+'\n')
 

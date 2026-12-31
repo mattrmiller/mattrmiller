@@ -25,9 +25,12 @@ jobs:
           output-path: .github-profile-stats/raw.json
           include-traffic: 'false'
           include-rest-repo-stats: 'false'
-          include-private-repository-details: 'false'
+          include-private-repository-details: 'true' # Runner only. Never upload raw.json.
           include-private-cache-details: 'false'
       - run: node scripts/generate-stats.mjs
+      - name: Remove raw repository data
+        if: always()
+        run: rm -f .github-profile-stats/raw.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: public-stats
@@ -53,8 +56,7 @@ jobs:
           test -s assets/github-stats.svg
           test -s assets/github-stats.json
           test -s assets/github-trophies.svg
-          perl -pi -e 's{<!-- trophy-card -->}{[![Profile trophy ranks](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)}' README.md
-          git add README.md assets/github-stats.svg assets/github-stats.json assets/github-trophies.svg
+          git add assets/github-stats.svg assets/github-stats.json assets/github-trophies.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
