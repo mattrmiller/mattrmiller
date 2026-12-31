@@ -16,6 +16,11 @@ classy geeks: [classygeeks.com](https://classygeeks.com)
   <img src="./assets/github-stats.svg" width="800" alt="Matt Miller GitHub contributions, streaks and languages">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-heatmap-dark.svg">
+  <img src="./assets/github-heatmap.svg" width="800" alt="Weekly contribution heatmap for the past year">
+</picture>
+
 # 💻 Proficiency In:
 
 ## Programming Languages:

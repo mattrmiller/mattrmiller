@@ -1,3 +1,4 @@
+import { renderHeatmap } from './heatmap.mjs'
 import { renderCards } from './cards.mjs'
 import { readFileSync, writeFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -57,5 +58,18 @@ if (new Set(owned.flatMap(repo => repo.languages.map(l => l.languageName))).size
 
 const summary = {updated,metrics,languages,years,days}
 renderCards(summary, trophies, includesPrivate)
+renderHeatmap(summary)
 writeFileSync('assets/github-stats.json',JSON.stringify(summary)+'\n')
 console.log('Private repositories included:', includesPrivate)
+
+// Check the exact public outputs without printing sensitive values on failure.
+const outputs = ['stats','trophies','heatmap'].flatMap(name =>
+  ['', '-dark'].map(theme => 'assets/github-'+name+theme+'.svg'))
+outputs.push('assets/github-stats.json')
+const published = outputs.map(path => readFileSync(path,'utf8')).join('\n').toLowerCase()
+for (const repo of raw.repositories.filter(r => r.isPrivate)) {
+  for (const id of [repo.nameWithOwner, repo.url].filter(Boolean)) {
+    assert(!published.includes(id.toLowerCase()), 'Private repository reference in generated files')
+  }
+}
+console.log('Public asset privacy check passed')

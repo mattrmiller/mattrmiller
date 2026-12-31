@@ -41,7 +41,10 @@ async function showActivity(card) {
   select.onchange = draw
   draw()
   const anchor = card.closest('p') || card.closest('picture') || card
-  anchor.after(panel)
+  // Retain the static README calendar until interactive data is ready.
+  const fallback = document.querySelector('img[src$="github-heatmap.svg"]')
+  if (fallback) (fallback.closest('p') || fallback.closest('picture') || fallback).replaceWith(panel)
+  else anchor.after(panel)
 }
 const card = document.querySelector('img[src$="github-stats.svg"]')
 if (card) showActivity(card).catch(console.warn)

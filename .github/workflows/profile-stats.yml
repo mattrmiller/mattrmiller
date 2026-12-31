@@ -38,6 +38,8 @@ jobs:
             assets/github-stats.svg
             assets/github-stats-dark.svg
             assets/github-stats.json
+            assets/github-heatmap.svg
+            assets/github-heatmap-dark.svg
             assets/github-trophies.svg
             assets/github-trophies-dark.svg
           if-no-files-found: error
@@ -60,7 +62,9 @@ jobs:
           test -s assets/github-trophies.svg
           test -s assets/github-stats-dark.svg
           test -s assets/github-trophies-dark.svg
-          git add assets/github-stats.json assets/github-{stats,trophies}{,-dark}.svg
+          test -s assets/github-heatmap.svg
+          test -s assets/github-heatmap-dark.svg
+          git add assets/github-stats.json assets/github-{stats,trophies,heatmap}{,-dark}.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
