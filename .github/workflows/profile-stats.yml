@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Test privacy checks with synthetic data
+        run: node --test scripts/privacy.test.mjs
       - uses: LukasParke/stats-action@aafeb9820b75f97c5408c0dfdcb6f0a0ab2d0342 # 0.0.8
         env:
           GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
@@ -28,6 +30,11 @@ jobs:
           include-private-repository-details: 'true' # Runner only. Never upload raw.json.
           include-private-cache-details: 'false'
       - run: node scripts/generate-stats.mjs
+      - name: Check public files for private repositories and tokens
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node --input-type=module -e "import { checkGeneratedFiles } from './scripts/privacy.mjs'; checkGeneratedFiles()"
       - name: Remove raw repository data
         if: always()
         run: rm -f .github-profile-stats/raw.json
