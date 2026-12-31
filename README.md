@@ -11,7 +11,7 @@ linkedin: [mattrmillerco](https://www.linkedin.com/in/mattrmillerco/)
 classy geeks: [classygeeks.com](https://classygeeks.com)
 
 # 📊 GitHub Stats:
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/mattrmiller?cardType=github&theme=ayu-mirage&preferLogin=false)](https://git.io/awesome-stats-card)
+![Matt Miller GitHub contributions, streaks and languages](./assets/github-stats.svg)
 
 # 💻 Proficiency In:
 

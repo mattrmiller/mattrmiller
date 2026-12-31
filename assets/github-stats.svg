@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" font-family="system-ui, sans-serif">
+<title>Matt Miller · GitHub activity</title>
+<rect width="760" height="372" rx="16" fill="#172131"/>
+<text x="28" y="38" font-size="19" fill="#f4f7ff">@mattrmiller   /   GitHub activity</text>
+<text x="575" y="37" font-size="14" fill="#b9c6da">Updated 2026-12-31</text>
+<rect x="28" y="55" width="704" height="1" rx="3" fill="#344257"/>
+<text x="28" y="98" font-size="26" fill="#78e3ce">83,690</text>
+<text x="28" y="121" font-size="14" fill="#b9c6da">Contributions</text>
+<text x="207" y="98" font-size="26" fill="#78e3ce">6d</text>
+<text x="207" y="121" font-size="14" fill="#b9c6da">Current streak</text>
+<text x="377" y="98" font-size="26" fill="#78e3ce">28d</text>
+<text x="377" y="121" font-size="14" fill="#b9c6da">Best streak</text>
+<text x="536" y="98" font-size="26" fill="#78e3ce">66</text>
+<text x="536" y="121" font-size="14" fill="#b9c6da">Stars</text>
+<text x="650" y="98" font-size="26" fill="#78e3ce">6</text>
+<text x="650" y="121" font-size="14" fill="#b9c6da">Forks</text>
+<text x="28" y="168" font-size="16" fill="#fff">Annual contributions</text>
+<text x="406" y="168" font-size="16" fill="#fff">Top languages by code size</text>
+<rect x="29" y="219" width="43" height="100" rx="3" fill="#78e3ce"/>
+<text x="29" y="211" font-size="12" fill="#b9c6da">5,545</text>
+<text x="29" y="342" font-size="13" fill="#b9c6da">2021</text>
+<rect x="88" y="224" width="43" height="95" rx="3" fill="#78e3ce"/>
+<text x="88" y="216" font-size="12" fill="#b9c6da">5,302</text>
+<text x="88" y="342" font-size="13" fill="#b9c6da">2022</text>
+<rect x="147" y="226" width="43" height="93" rx="3" fill="#78e3ce"/>
+<text x="147" y="218" font-size="12" fill="#b9c6da">5,153</text>
+<text x="147" y="342" font-size="13" fill="#b9c6da">2023</text>
+<rect x="206" y="224" width="43" height="95" rx="3" fill="#78e3ce"/>
+<text x="206" y="216" font-size="12" fill="#b9c6da">5,292</text>
+<text x="206" y="342" font-size="13" fill="#b9c6da">2024</text>
+<rect x="265" y="223" width="43" height="96" rx="3" fill="#78e3ce"/>
+<text x="265" y="215" font-size="12" fill="#b9c6da">5,336</text>
+<text x="265" y="342" font-size="13" fill="#b9c6da">2025</text>
+<rect x="324" y="203" width="43" height="116" rx="3" fill="#78e3ce"/>
+<text x="324" y="195" font-size="12" fill="#b9c6da">6,454</text>
+<text x="324" y="342" font-size="13" fill="#b9c6da">2026</text>
+<text x="406" y="199" font-size="14" fill="#b9c6da">Go</text>
+<text x="671" y="199" font-size="14" fill="#b9c6da">51.81%</text>
+<rect x="406" y="206" width="326" height="5" rx="3" fill="#344257"/>
+<rect x="406" y="206" width="168.9006" height="5" rx="3" fill="#a6b9ff"/>
+<text x="406" y="235" font-size="14" fill="#b9c6da">Groovy</text>
+<text x="671" y="235" font-size="14" fill="#b9c6da">31.31%</text>
+<rect x="406" y="242" width="326" height="5" rx="3" fill="#344257"/>
+<rect x="406" y="242" width="102.07059999999998" height="5" rx="3" fill="#a6b9ff"/>
+<text x="406" y="271" font-size="14" fill="#b9c6da">Python</text>
+<text x="671" y="271" font-size="14" fill="#b9c6da">5.14%</text>
+<rect x="406" y="278" width="326" height="5" rx="3" fill="#344257"/>
+<rect x="406" y="278" width="16.7564" height="5" rx="3" fill="#a6b9ff"/>
+<text x="406" y="307" font-size="14" fill="#b9c6da">Swift</text>
+<text x="671" y="307" font-size="14" fill="#b9c6da">4.36%</text>
+<rect x="406" y="314" width="326" height="5" rx="3" fill="#344257"/>
+<rect x="406" y="314" width="14.2136" height="5" rx="3" fill="#a6b9ff"/>
+<text x="406" y="343" font-size="14" fill="#b9c6da">PHP</text>
+<text x="671" y="343" font-size="14" fill="#b9c6da">3.54%</text>
+<rect x="406" y="350" width="326" height="5" rx="3" fill="#344257"/>
+<rect x="406" y="350" width="11.5404" height="5" rx="3" fill="#a6b9ff"/>
+</svg>
