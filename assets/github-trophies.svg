@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 264" width="760" height="264" font-family="system-ui,sans-serif">
+<title>Commits SSS, Reviews A, Pull requests B, Issues C, Stars AA, Followers A, Repositories B, Experience SS, Long-time user ★, Multilingual ★</title>
+<rect width="760" height="264" rx="16" fill="#172131"/>
+<text x="22" y="30" font-size="17" fill="#f4f7ff">Profile trophy ranks</text>
+<text x="523" y="29" font-size="14" fill="#b9c6da">Based on collected totals</text>
+<g transform="translate(84 74)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#78e3ce" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#78e3ce">SSS</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Commits</text></g>
+<g transform="translate(232 74)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">A</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Reviews</text></g>
+<g transform="translate(380 74)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">B</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Pull requests</text></g>
+<g transform="translate(528 74)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">C</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Issues</text></g>
+<g transform="translate(676 74)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">AA</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Stars</text></g>
+<g transform="translate(84 178)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">A</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Followers</text></g>
+<g transform="translate(232 178)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#a6b9ff" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#a6b9ff">B</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Repositories</text></g>
+<g transform="translate(380 178)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#78e3ce" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#78e3ce">SS</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Experience</text></g>
+<g transform="translate(528 178)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#ffd580" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#ffd580">★</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Long-time user</text></g>
+<g transform="translate(676 178)" text-anchor="middle">
+    <path d="M-27 -20 H27 V3 L0 22 L-27 3 Z" fill="#23354a" stroke="#ffd580" stroke-width="2"/>
+    <text x="0" y="4" font-size="19" fill="#ffd580">★</text><text x="0" y="47" font-size="14" fill="#f4f7ff">Multilingual</text></g>
+</svg>
