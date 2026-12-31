@@ -16,18 +16,6 @@ classy geeks: [classygeeks.com](https://classygeeks.com)
   <img src="./assets/github-stats.svg" width="800" alt="Matt Miller GitHub contributions, streaks and languages">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-heatmap-dark.svg">
-  <img src="./assets/github-heatmap.svg" width="800" alt="Weekly contribution heatmap for the past year">
-</picture>
-
-<details>
-<summary>Choose a contribution year on mattrmiller.com</summary>
-
-[Latest](https://mattrmiller.com/#calendar) · [2026](https://mattrmiller.com/?year=2026#calendar) · [2025](https://mattrmiller.com/?year=2025#calendar) · [2024](https://mattrmiller.com/?year=2024#calendar) · [2023](https://mattrmiller.com/?year=2023#calendar) · [2022](https://mattrmiller.com/?year=2022#calendar) · [2021](https://mattrmiller.com/?year=2021#calendar) · [2020](https://mattrmiller.com/?year=2020#calendar) · [2019](https://mattrmiller.com/?year=2019#calendar) · [2018](https://mattrmiller.com/?year=2018#calendar) · [2017](https://mattrmiller.com/?year=2017#calendar) · [2016](https://mattrmiller.com/?year=2016#calendar) · [2015](https://mattrmiller.com/?year=2015#calendar) · [2014](https://mattrmiller.com/?year=2014#calendar) · [2013](https://mattrmiller.com/?year=2013#calendar) · [2012](https://mattrmiller.com/?year=2012#calendar) · [2011](https://mattrmiller.com/?year=2011#calendar)
-
-</details>
-
 # 💻 Proficiency In:
 
 ## Programming Languages:
