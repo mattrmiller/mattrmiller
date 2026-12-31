@@ -1,0 +1,45 @@
+:root { color-scheme:dark; --green:#54e2b0; --line:#293541; --muted:#a6b5c4 }
+* { box-sizing:border-box }
+body {
+  margin:0 auto; max-width:848px; padding:0 24px;
+  background:radial-gradient(ellipse 700px 460px at 54% 0,#10312e66,transparent),#090e14;
+  color:#eff5fb; font:16px/1.6 system-ui,sans-serif;
+}
+a,summary { color:var(--green); text-decoration:none; cursor:pointer }
+a:hover,summary:hover { text-decoration:underline; text-underline-offset:5px }
+header,footer,nav { display:flex; align-items:center; gap:clamp(14px,4vw,30px); flex-wrap:wrap }
+header,footer { justify-content:space-between; padding:22px 0; font-size:14px }
+header { border-bottom:1px solid var(--line) }
+header a { color:#d5dfe9 }
+.mark { font-size:21px; font-weight:850; letter-spacing:-1px }
+span,.eyebrow { color:var(--green) }
+.intro { padding:clamp(38px,7vw,74px) 0 40px }
+.eyebrow { font:600 12px/1.6 ui-monospace,monospace; text-transform:uppercase; letter-spacing:1.5px }
+h1,h2 { line-height:1.15; letter-spacing:-.035em }
+.intro h1 { font-size:clamp(36px,7.3vw,68px); margin:12px 0 18px; letter-spacing:-.06em }
+.intro p { color:#bdcbd8; max-width:650px; font-size:clamp(17px,2.4vw,21px); margin:0 0 22px }
+.intro nav { font-size:15px; font-weight:600 }
+.intro details { margin-top:20px }
+.intro details p,summary { color:var(--muted); font-size:15px; margin-top:12px }
+article details { display:none }
+article h1,#-github-stats,#-github-trophies--achievements {
+  font-size:28px; margin:30px 0 20px; padding-top:34px; border-top:1px solid var(--line)
+}
+#-github-stats { margin-top:0 }
+article h2 { margin:28px 0 14px; font-size:18px }
+article p { color:var(--muted) }
+img { max-width:100%; height:auto; vertical-align:middle; margin-bottom:5px }
+picture img { display:block; width:100% }
+#calendar { padding:18px 20px; background:#0d1117; border:1px solid var(--line); border-radius:16px }
+#calendar p { margin:0; color:var(--muted) }
+#calendar strong { display:inline-block; font-size:14px }
+select { padding:6px 10px; background:#18242d; color:var(--green); border:1px solid #40505e; border-radius:7px; font:inherit }
+.calendar button:hover,.calendar button:focus-visible { outline:2px solid white }
+footer { margin-top:56px; border-top:1px solid var(--line); padding:36px 0 48px }
+footer strong { display:block; font-size:18px }
+@media(max-width:520px) {
+  body { padding:0 15px }
+  header,footer { font-size:13px }
+  #calendar { padding:14px }
+  #calendar strong { display:block; margin:10px 0 0!important }
+}

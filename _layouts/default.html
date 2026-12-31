@@ -1,21 +1,46 @@
 <!DOCTYPE html>
-<html>
-
-{% include head.html %}
-
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}">
+  <script defer src="{{ '/assets/activity.js' | relative_url }}"></script>
+</head>
 <body>
-
-{% include header.html %}
-
-<div class="page-content">
-    <div class="wrapper">
-        {{ content }}
-        <script defer src="{{ '/assets/activity.js' | relative_url }}"></script>
-    </div>
-</div>
-
-{% include footer.html %}
-
+<header>
+  <a class="mark" href="/" aria-label="Matthew R. Miller home">MRM<span>.</span></a>
+  <nav><a href="#-github-stats">Activity</a><a href="#-proficiency-in">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="intro">
+    <div class="eyebrow">Software engineering &amp; leadership</div>
+    <h1>{{ site.title }}<span>.</span></h1>
+    <p>I build web applications and backend services, lead engineering teams, and contribute to open source.</p>
+    <nav>
+      <a href="https://github.com/mattrmiller">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/mattrmillerco/">LinkedIn ↗</a>
+      <a href="https://classygeeks.com">Classy Geeks ↗</a>
+    </nav>
+    <details><summary>More about me</summary>{{ content | split: '<h1' | first }}</details>
+  </section>
+  <article>
+    {% assign sections = content | split: '<h1 id="-github-stats">' %}
+    {% if sections.size > 1 %}
+      <h2 id="-github-stats">GitHub activity</h2>
+      {% assign profile = sections.last | split: '</h1>' %}
+      {% assign body = sections.last | remove_first: profile.first | remove_first: '</h1>' %}
+      {{ body | replace: '(prefers-color-scheme: dark)', 'all' | replace: '💻 Proficiency In:', 'Technical skills' | replace: '🏆 GitHub Trophies &amp; Achievements', 'Trophies &amp; achievements' }}
+    {% else %}
+      {{ content }}
+    {% endif %}
+  </article>
+</main>
+<footer id="contact">
+  <div><strong>{{ site.title }}</strong><a href="mailto:mattrmiller@gmail.com">mattrmiller@gmail.com</a></div>
+  <a href="#">Back to top ↑</a>
+</footer>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKNVG4TDS3"></script>
 <script>
